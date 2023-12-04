@@ -20,6 +20,18 @@ feature {} -- External calls
                }"
                end
 
+	g_bookmark_file_get_type: like long_unsigned 
+
+		-- function g_bookmark_file_get_type (in `/usr/include/glib-2.0/gobject/glib-types.h')
+               -- g_bookmark_file_get_type
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_bookmark_file_get_type()"
+               }"
+               end
+
 	g_byte_array_get_type: like long_unsigned 
 
 		-- function g_byte_array_get_type (in `/usr/include/glib-2.0/gobject/glib-types.h')
@@ -224,6 +236,18 @@ feature {} -- External calls
                }"
                end
 
+	g_pattern_spec_get_type: like long_unsigned 
+
+		-- function g_pattern_spec_get_type (in `/usr/include/glib-2.0/gobject/glib-types.h')
+               -- g_pattern_spec_get_type
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_pattern_spec_get_type()"
+               }"
+               end
+
 	g_pollfd_get_type: like long_unsigned 
 
 		-- function g_pollfd_get_type (in `/usr/include/glib-2.0/gobject/glib-types.h')
@@ -305,6 +329,30 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_time_zone_get_type()"
+               }"
+               end
+
+	g_tree_get_type: like long_unsigned 
+
+		-- function g_tree_get_type (in `/usr/include/glib-2.0/gobject/glib-types.h')
+               -- g_tree_get_type
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_tree_get_type()"
+               }"
+               end
+
+	g_uri_get_type: like long_unsigned 
+
+		-- function g_uri_get_type (in `/usr/include/glib-2.0/gobject/glib-types.h')
+               -- g_uri_get_type
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_uri_get_type()"
                }"
                end
 

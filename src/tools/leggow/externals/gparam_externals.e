@@ -104,6 +104,18 @@ feature {} -- External calls
                }"
                end
 
+	g_param_spec_is_valid_name (a_name: POINTER): INTEGER 
+
+		-- function g_param_spec_is_valid_name (in `/usr/include/glib-2.0/gobject/gparam.h')
+               -- g_param_spec_is_valid_name
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_param_spec_is_valid_name"
+               }"
+               end
+
 	g_param_spec_pool_insert (a_pool: POINTER; a_pspec: POINTER; an_owner_type: like long_unsigned) 
 
 		-- function g_param_spec_pool_insert (in `/usr/include/glib-2.0/gobject/gparam.h')
@@ -294,6 +306,18 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_param_value_defaults"
+               }"
+               end
+
+	g_param_value_is_valid (a_pspec: POINTER; a_value: POINTER): INTEGER 
+
+		-- function g_param_value_is_valid (in `/usr/include/glib-2.0/gobject/gparam.h')
+               -- g_param_value_is_valid
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_param_value_is_valid"
                }"
                end
 

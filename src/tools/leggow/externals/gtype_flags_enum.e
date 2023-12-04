@@ -9,41 +9,64 @@ create {ANY} default_create
 feature {ANY} -- Validity
     is_valid_value (a_value: INTEGER): BOOLEAN
         do
-            Result := (a_value=0 or (a_value & (abstract_low_level | 
-				value_abstract_low_level)).to_boolean)
+            Result := ((a_value = abstract_low_level)  or else
+				(a_value = deprecated_low_level)  or else
+				(a_value = final_low_level)  or else
+				(a_value = none_low_level)  or else
+				(a_value = value_abstract_low_level) )
 		end
 
 feature {ANY} -- Setters
 	default_create,
 	set_abstract
                do
-                       value := value.bit_or(abstract_low_level)
+                       value := abstract_low_level
                end
 
-	unset_abstract
+	set_deprecated
                do
-                       value := value.bit_xor(abstract_low_level)
+                       value := deprecated_low_level
+               end
+
+	set_final
+               do
+                       value := final_low_level
+               end
+
+	set_none
+               do
+                       value := none_low_level
                end
 
 	set_value_abstract
                do
-                       value := value.bit_or(value_abstract_low_level)
-               end
-
-	unset_value_abstract
-               do
-                       value := value.bit_xor(value_abstract_low_level)
+                       value := value_abstract_low_level
                end
 
 feature {ANY} -- Queries
        is_abstract: BOOLEAN
                do
-                       Result := (value.bit_and(abstract_low_level).to_boolean)
+                       Result := (value=abstract_low_level)
+               end
+
+       is_deprecated: BOOLEAN
+               do
+                       Result := (value=deprecated_low_level)
+               end
+
+       is_final: BOOLEAN
+               do
+                       Result := (value=final_low_level)
+               end
+
+       is_none: BOOLEAN
+               do
+                       Result := (value=none_low_level)
                end
 
        is_value_abstract: BOOLEAN
                do
-                       Result := (value.bit_and(value_abstract_low_level).to_boolean)
+                       Result := (value=value_abstract_low_level)
                end
 
 feature {WRAPPER, WRAPPER_HANDLER} -- Low level values
@@ -53,6 +76,33 @@ feature {WRAPPER, WRAPPER_HANDLER} -- Low level values
                        location: "."
                        module_name: "plugin"
                        feature_name: "G_TYPE_FLAG_ABSTRACT"
+                       }"
+               end
+
+     deprecated_low_level: INTEGER
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "G_TYPE_FLAG_DEPRECATED"
+                       }"
+               end
+
+     final_low_level: INTEGER
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "G_TYPE_FLAG_FINAL"
+                       }"
+               end
+
+     none_low_level: INTEGER
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "G_TYPE_FLAG_NONE"
                        }"
                end
 

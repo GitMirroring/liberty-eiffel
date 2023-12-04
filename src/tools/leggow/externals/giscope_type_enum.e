@@ -11,6 +11,7 @@ feature {ANY} -- Validity
         do
             Result := ((a_value = async_low_level)  or else
 				(a_value = call_low_level)  or else
+				(a_value = forever_low_level)  or else
 				(a_value = invalid_low_level)  or else
 				(a_value = notified_low_level) )
 		end
@@ -25,6 +26,11 @@ feature {ANY} -- Setters
 	set_call
                do
                        value := call_low_level
+               end
+
+	set_forever
+               do
+                       value := forever_low_level
                end
 
 	set_invalid
@@ -46,6 +52,11 @@ feature {ANY} -- Queries
        is_call: BOOLEAN
                do
                        Result := (value=call_low_level)
+               end
+
+       is_forever: BOOLEAN
+               do
+                       Result := (value=forever_low_level)
                end
 
        is_invalid: BOOLEAN
@@ -74,6 +85,15 @@ feature {WRAPPER, WRAPPER_HANDLER} -- Low level values
                        location: "."
                        module_name: "plugin"
                        feature_name: "GI_SCOPE_TYPE_CALL"
+                       }"
+               end
+
+     forever_low_level: INTEGER
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "GI_SCOPE_TYPE_FOREVER"
                        }"
                end
 

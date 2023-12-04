@@ -1,7 +1,7 @@
 -- This file has been created by wrappers_generator.
 -- Any change will be lost by the next execution of the tool.
 deferred class GIBASE_INFO_STRUCT
--- Wrapper of struct _GIBaseInfoStub defined in file /usr/include/gobject-introspection-1.0/gibaseinfo.h
+-- Wrapper of struct _GIBaseInfoStub defined in file /usr/include/gobject-introspection-1.0/gitypes.h
 
 insert STANDARD_C_LIBRARY_TYPES
 

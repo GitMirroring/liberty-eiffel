@@ -68,6 +68,18 @@ feature {} -- External calls
                }"
                end
 
+	g_enum_to_string (a_g_enum_type: like long_unsigned; a_value: INTEGER): POINTER 
+
+		-- function g_enum_to_string (in `/usr/include/glib-2.0/gobject/genums.h')
+               -- g_enum_to_string
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_enum_to_string"
+               }"
+               end
+
 	g_flags_complete_type_info (a_g_flags_type: like long_unsigned; an_info: POINTER; a_const_values: POINTER) 
 
 		-- function g_flags_complete_type_info (in `/usr/include/glib-2.0/gobject/genums.h')
@@ -125,6 +137,18 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_flags_register_static"
+               }"
+               end
+
+	g_flags_to_string (a_flags_type: like long_unsigned; a_value: NATURAL): POINTER 
+
+		-- function g_flags_to_string (in `/usr/include/glib-2.0/gobject/genums.h')
+               -- g_flags_to_string
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_flags_to_string"
                }"
                end
 

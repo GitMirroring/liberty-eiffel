@@ -116,6 +116,18 @@ feature {} -- External calls
                }"
                end
 
+	g_object_info_get_final (an_info: POINTER): INTEGER 
+
+		-- function g_object_info_get_final (in `/usr/include/gobject-introspection-1.0/giobjectinfo.h')
+               -- g_object_info_get_final
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_object_info_get_final"
+               }"
+               end
+
 	g_object_info_get_fundamental (an_info: POINTER): INTEGER 
 
 		-- function g_object_info_get_fundamental (in `/usr/include/gobject-introspection-1.0/giobjectinfo.h')

@@ -68,6 +68,18 @@ feature {} -- Low-level setters
       }"
       end
 
+   gparam_spec_class_struct_set_value_is_valid (a_structure: POINTER; a_value: POINTER) 
+         -- Setter for value_is_valid field of GPARAM_SPEC_CLASS_STRUCT structure.
+         -- TODO: setter description
+
+      external "plug_in"
+      alias "{
+         location: "."
+         module_name: "plugin"
+         feature_name: "gparam_spec_class_struct_set_value_is_valid"
+      }"
+      end
+
    gparam_spec_class_struct_set_dummy (a_structure: POINTER; a_value: POINTER) 
          -- Setter for dummy field of GPARAM_SPEC_CLASS_STRUCT structure.
          -- TODO: setter description
@@ -140,6 +152,18 @@ feature {} -- Low-level queries
          location: "."
          module_name: "plugin"
          feature_name: "gparam_spec_class_struct_get_values_cmp"
+      }"
+      end
+
+   gparam_spec_class_struct_get_value_is_valid (a_structure: POINTER): POINTER 
+         -- Query for value_is_valid field of GPARAM_SPEC_CLASS_STRUCT structure.
+         -- TODO: getter description
+
+      external "plug_in"
+      alias "{
+         location: "."
+         module_name: "plugin"
+         feature_name: "gparam_spec_class_struct_get_value_is_valid"
       }"
       end
 

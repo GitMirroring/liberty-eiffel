@@ -9,7 +9,8 @@ create {ANY} default_create
 feature {ANY} -- Validity
     is_valid_value (a_value: INTEGER): BOOLEAN
         do
-            Result := (a_value=0 or (a_value & (action_low_level | 
+            Result := (a_value=0 or (a_value & (accumulator_first_run_low_level | 
+				action_low_level | 
 				deprecated_low_level | 
 				detailed_low_level | 
 				must_collect_low_level | 
@@ -22,6 +23,16 @@ feature {ANY} -- Validity
 
 feature {ANY} -- Setters
 	default_create,
+	set_accumulator_first_run
+               do
+                       value := value.bit_or(accumulator_first_run_low_level)
+               end
+
+	unset_accumulator_first_run
+               do
+                       value := value.bit_xor(accumulator_first_run_low_level)
+               end
+
 	set_action
                do
                        value := value.bit_or(action_low_level)
@@ -113,6 +124,11 @@ feature {ANY} -- Setters
                end
 
 feature {ANY} -- Queries
+       is_accumulator_first_run: BOOLEAN
+               do
+                       Result := (value.bit_and(accumulator_first_run_low_level).to_boolean)
+               end
+
        is_action: BOOLEAN
                do
                        Result := (value.bit_and(action_low_level).to_boolean)
@@ -159,6 +175,15 @@ feature {ANY} -- Queries
                end
 
 feature {WRAPPER, WRAPPER_HANDLER} -- Low level values
+     accumulator_first_run_low_level: INTEGER
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "G_SIGNAL_ACCUMULATOR_FIRST_RUN"
+                       }"
+               end
+
      action_low_level: INTEGER
                external "plug_in"
                alias "{

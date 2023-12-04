@@ -164,6 +164,18 @@ feature {} -- External calls
                }"
                end
 
+	g_irepository_get_object_gtype_interfaces (a_repository: POINTER; a_gtype: like long_unsigned; a_n_interfaces_out: POINTER; an_interfaces_out: POINTER) 
+
+		-- function g_irepository_get_object_gtype_interfaces (in `/usr/include/gobject-introspection-1.0/girepository.h')
+               -- g_irepository_get_object_gtype_interfaces
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_irepository_get_object_gtype_interfaces"
+               }"
+               end
+
 	g_irepository_get_option_group: POINTER 
 
 		-- function g_irepository_get_option_group (in `/usr/include/gobject-introspection-1.0/girepository.h')

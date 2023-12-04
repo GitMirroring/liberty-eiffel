@@ -8,6 +8,18 @@ insert ANY undefine is_equal, copy end
 		STANDARD_C_LIBRARY_TYPES
 feature {} -- External calls
 
+	g_assert_finalize_object (an_object: POINTER) 
+
+		-- function g_assert_finalize_object (in `/usr/include/glib-2.0/gobject/gobject.h')
+               -- g_assert_finalize_object
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_assert_finalize_object"
+               }"
+               end
+
 	g_cclosure_new_object (a_callback_func: POINTER; an_object: POINTER): POINTER 
 
 		-- function g_cclosure_new_object (in `/usr/include/glib-2.0/gobject/gobject.h')
@@ -41,6 +53,18 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_clear_object"
+               }"
+               end
+
+	g_clear_weak_pointer (a_weak_pointer_location: POINTER) 
+
+		-- function g_clear_weak_pointer (in `/usr/include/glib-2.0/gobject/gobject.h')
+               -- g_clear_weak_pointer
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_clear_weak_pointer"
                }"
                end
 
@@ -308,6 +332,18 @@ feature {} -- External calls
                }"
                end
 
+	g_object_getv (an_object: POINTER; a_n_properties: NATURAL; a_names: POINTER; a_values: POINTER) 
+
+		-- function g_object_getv (in `/usr/include/glib-2.0/gobject/gobject.h')
+               -- g_object_getv
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_object_getv"
+               }"
+               end
+
 	g_object_interface_find_property (a_g_iface: POINTER; a_property_name: POINTER): POINTER 
 
 		-- function g_object_interface_find_property (in `/usr/include/glib-2.0/gobject/gobject.h')
@@ -377,6 +413,18 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_object_new_valist"
+               }"
+               end
+
+	g_object_new_with_properties (an_object_type: like long_unsigned; a_n_properties: NATURAL; a_names: POINTER; a_values: POINTER): POINTER 
+
+		-- function g_object_new_with_properties (in `/usr/include/glib-2.0/gobject/gobject.h')
+               -- g_object_new_with_properties
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_object_new_with_properties"
                }"
                end
 
@@ -584,6 +632,18 @@ feature {} -- External calls
                }"
                end
 
+	g_object_setv (an_object: POINTER; a_n_properties: NATURAL; a_names: POINTER; a_values: POINTER) 
+
+		-- function g_object_setv (in `/usr/include/glib-2.0/gobject/gobject.h')
+               -- g_object_setv
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_object_setv"
+               }"
+               end
+
 	g_object_steal_data (an_object: POINTER; a_key: POINTER): POINTER 
 
 		-- function g_object_steal_data (in `/usr/include/glib-2.0/gobject/gobject.h')
@@ -605,6 +665,18 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_object_steal_qdata"
+               }"
+               end
+
+	g_object_take_ref (an_object: POINTER): POINTER 
+
+		-- function g_object_take_ref (in `/usr/include/glib-2.0/gobject/gobject.h')
+               -- g_object_take_ref
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_object_take_ref"
                }"
                end
 
@@ -677,6 +749,18 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_set_object"
+               }"
+               end
+
+	g_set_weak_pointer (a_weak_pointer_location: POINTER; a_new_object: POINTER): INTEGER 
+
+		-- function g_set_weak_pointer (in `/usr/include/glib-2.0/gobject/gobject.h')
+               -- g_set_weak_pointer
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_set_weak_pointer"
                }"
                end
 

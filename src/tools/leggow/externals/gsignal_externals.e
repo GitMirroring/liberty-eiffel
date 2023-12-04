@@ -8,6 +8,18 @@ insert ANY undefine is_equal, copy end
 		STANDARD_C_LIBRARY_TYPES
 feature {} -- External calls
 
+	g_clear_signal_handler (a_handler_id_ptr: POINTER; an_instance: POINTER) 
+
+		-- function g_clear_signal_handler (in `/usr/include/glib-2.0/gobject/gsignal.h')
+               -- g_clear_signal_handler
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_clear_signal_handler"
+               }"
+               end
+
 	g_signal_accumulator_first_wins (an_ihint: POINTER; a_return_accu: POINTER; a_handler_return: POINTER; a_dummy: POINTER): INTEGER 
 
 		-- function g_signal_accumulator_first_wins (in `/usr/include/glib-2.0/gobject/gsignal.h')
@@ -281,6 +293,18 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_signal_has_handler_pending"
+               }"
+               end
+
+	g_signal_is_valid_name (a_name: POINTER): INTEGER 
+
+		-- function g_signal_is_valid_name (in `/usr/include/glib-2.0/gobject/gsignal.h')
+               -- g_signal_is_valid_name
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_signal_is_valid_name"
                }"
                end
 

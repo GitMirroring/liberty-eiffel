@@ -8,6 +8,30 @@ insert ANY undefine is_equal, copy end
 		STANDARD_C_LIBRARY_TYPES
 feature {} -- External calls
 
+	g_callable_info_create_closure (a_callable_info: POINTER; a_cif: POINTER; a_callback: POINTER; an_user_data: POINTER): POINTER 
+
+		-- function g_callable_info_create_closure (in `/usr/include/gobject-introspection-1.0/girffi.h')
+               -- g_callable_info_create_closure
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_callable_info_create_closure"
+               }"
+               end
+
+	g_callable_info_destroy_closure (a_callable_info: POINTER; a_closure: POINTER) 
+
+		-- function g_callable_info_destroy_closure (in `/usr/include/gobject-introspection-1.0/girffi.h')
+               -- g_callable_info_destroy_closure
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_callable_info_destroy_closure"
+               }"
+               end
+
 	g_callable_info_free_closure (a_callable_info: POINTER; a_closure: POINTER) 
 
 		-- function g_callable_info_free_closure (in `/usr/include/gobject-introspection-1.0/girffi.h')
@@ -17,6 +41,18 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_callable_info_free_closure"
+               }"
+               end
+
+	g_callable_info_get_closure_native_address (a_callable_info: POINTER; a_closure: POINTER): POINTER 
+
+		-- function g_callable_info_get_closure_native_address (in `/usr/include/gobject-introspection-1.0/girffi.h')
+               -- g_callable_info_get_closure_native_address
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_callable_info_get_closure_native_address"
                }"
                end
 
@@ -89,6 +125,18 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "gi_type_info_extract_ffi_return_value"
+               }"
+               end
+
+	gi_type_tag_extract_ffi_return_value (a_return_tag: INTEGER; an_interface_type: INTEGER; a_ffi_value: POINTER; an_arg: POINTER) 
+
+		-- function gi_type_tag_extract_ffi_return_value (in `/usr/include/gobject-introspection-1.0/girffi.h')
+               -- gi_type_tag_extract_ffi_return_value
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "gi_type_tag_extract_ffi_return_value"
                }"
                end
 

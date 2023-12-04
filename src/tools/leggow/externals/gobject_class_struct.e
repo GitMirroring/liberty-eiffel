@@ -128,6 +128,42 @@ feature {} -- Low-level setters
       }"
       end
 
+   gobject_class_struct_set_n_construct_properties (a_structure: POINTER; a_value: like long_unsigned) 
+         -- Setter for n_construct_properties field of GOBJECT_CLASS_STRUCT structure.
+         -- TODO: setter description
+
+      external "plug_in"
+      alias "{
+         location: "."
+         module_name: "plugin"
+         feature_name: "gobject_class_struct_set_n_construct_properties"
+      }"
+      end
+
+   gobject_class_struct_set_pspecs (a_structure: POINTER; a_value: POINTER) 
+         -- Setter for pspecs field of GOBJECT_CLASS_STRUCT structure.
+         -- TODO: setter description
+
+      external "plug_in"
+      alias "{
+         location: "."
+         module_name: "plugin"
+         feature_name: "gobject_class_struct_set_pspecs"
+      }"
+      end
+
+   gobject_class_struct_set_n_pspecs (a_structure: POINTER; a_value: like long_unsigned) 
+         -- Setter for n_pspecs field of GOBJECT_CLASS_STRUCT structure.
+         -- TODO: setter description
+
+      external "plug_in"
+      alias "{
+         location: "."
+         module_name: "plugin"
+         feature_name: "gobject_class_struct_set_n_pspecs"
+      }"
+      end
+
    gobject_class_struct_set_pdummy (a_structure: POINTER; a_value: POINTER) 
          -- Setter for pdummy field of GOBJECT_CLASS_STRUCT structure.
          -- TODO: setter description
@@ -260,6 +296,42 @@ feature {} -- Low-level queries
          location: "."
          module_name: "plugin"
          feature_name: "gobject_class_struct_get_flags"
+      }"
+      end
+
+   gobject_class_struct_get_n_construct_properties (a_structure: POINTER): like long_unsigned 
+         -- Query for n_construct_properties field of GOBJECT_CLASS_STRUCT structure.
+         -- TODO: getter description
+
+      external "plug_in"
+      alias "{
+         location: "."
+         module_name: "plugin"
+         feature_name: "gobject_class_struct_get_n_construct_properties"
+      }"
+      end
+
+   gobject_class_struct_get_pspecs (a_structure: POINTER): POINTER 
+         -- Query for pspecs field of GOBJECT_CLASS_STRUCT structure.
+         -- TODO: getter description
+
+      external "plug_in"
+      alias "{
+         location: "."
+         module_name: "plugin"
+         feature_name: "gobject_class_struct_get_pspecs"
+      }"
+      end
+
+   gobject_class_struct_get_n_pspecs (a_structure: POINTER): like long_unsigned 
+         -- Query for n_pspecs field of GOBJECT_CLASS_STRUCT structure.
+         -- TODO: getter description
+
+      external "plug_in"
+      alias "{
+         location: "."
+         module_name: "plugin"
+         feature_name: "gobject_class_struct_get_n_pspecs"
       }"
       end
 

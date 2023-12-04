@@ -344,6 +344,18 @@ feature {} -- External calls
                }"
                end
 
+	g_value_set_interned_string (a_value: POINTER; a_v_string: POINTER) 
+
+		-- function g_value_set_interned_string (in `/usr/include/glib-2.0/gobject/gvaluetypes.h')
+               -- g_value_set_interned_string
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_value_set_interned_string"
+               }"
+               end
+
 	g_value_set_long (a_value: POINTER; a_v_long: like long) 
 
 		-- function g_value_set_long (in `/usr/include/glib-2.0/gobject/gvaluetypes.h')

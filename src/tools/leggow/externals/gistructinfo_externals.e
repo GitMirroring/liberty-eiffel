@@ -44,6 +44,18 @@ feature {} -- External calls
                }"
                end
 
+	g_struct_info_get_copy_function (an_info: POINTER): POINTER 
+
+		-- function g_struct_info_get_copy_function (in `/usr/include/gobject-introspection-1.0/gistructinfo.h')
+               -- g_struct_info_get_copy_function
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_struct_info_get_copy_function"
+               }"
+               end
+
 	g_struct_info_get_field (an_info: POINTER; a_n: INTEGER): POINTER 
 
 		-- function g_struct_info_get_field (in `/usr/include/gobject-introspection-1.0/gistructinfo.h')
@@ -53,6 +65,18 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_struct_info_get_field"
+               }"
+               end
+
+	g_struct_info_get_free_function (an_info: POINTER): POINTER 
+
+		-- function g_struct_info_get_free_function (in `/usr/include/gobject-introspection-1.0/gistructinfo.h')
+               -- g_struct_info_get_free_function
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_struct_info_get_free_function"
                }"
                end
 

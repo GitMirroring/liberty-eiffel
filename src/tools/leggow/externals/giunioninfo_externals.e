@@ -32,6 +32,18 @@ feature {} -- External calls
                }"
                end
 
+	g_union_info_get_copy_function (an_info: POINTER): POINTER 
+
+		-- function g_union_info_get_copy_function (in `/usr/include/gobject-introspection-1.0/giunioninfo.h')
+               -- g_union_info_get_copy_function
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_union_info_get_copy_function"
+               }"
+               end
+
 	g_union_info_get_discriminator (an_info: POINTER; a_n: INTEGER): POINTER 
 
 		-- function g_union_info_get_discriminator (in `/usr/include/gobject-introspection-1.0/giunioninfo.h')
@@ -77,6 +89,18 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_union_info_get_field"
+               }"
+               end
+
+	g_union_info_get_free_function (an_info: POINTER): POINTER 
+
+		-- function g_union_info_get_free_function (in `/usr/include/gobject-introspection-1.0/giunioninfo.h')
+               -- g_union_info_get_free_function
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_union_info_get_free_function"
                }"
                end
 

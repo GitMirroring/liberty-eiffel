@@ -20,6 +20,18 @@ feature {} -- External calls
                }"
                end
 
+	g_type_info_argument_from_hash_pointer (an_info: POINTER; a_hash_pointer: POINTER; an_arg: POINTER) 
+
+		-- function g_type_info_argument_from_hash_pointer (in `/usr/include/gobject-introspection-1.0/gitypeinfo.h')
+               -- g_type_info_argument_from_hash_pointer
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_type_info_argument_from_hash_pointer"
+               }"
+               end
+
 	g_type_info_get_array_fixed_size (an_info: POINTER): INTEGER 
 
 		-- function g_type_info_get_array_fixed_size (in `/usr/include/gobject-introspection-1.0/gitypeinfo.h')
@@ -80,6 +92,18 @@ feature {} -- External calls
                }"
                end
 
+	g_type_info_get_storage_type (an_info: POINTER): INTEGER 
+
+		-- function g_type_info_get_storage_type (in `/usr/include/gobject-introspection-1.0/gitypeinfo.h')
+               -- g_type_info_get_storage_type
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_type_info_get_storage_type"
+               }"
+               end
+
 	g_type_info_get_tag (an_info: POINTER): INTEGER 
 
 		-- function g_type_info_get_tag (in `/usr/include/gobject-introspection-1.0/gitypeinfo.h')
@@ -89,6 +113,18 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_type_info_get_tag"
+               }"
+               end
+
+	g_type_info_hash_pointer_from_argument (an_info: POINTER; an_arg: POINTER): POINTER 
+
+		-- function g_type_info_hash_pointer_from_argument (in `/usr/include/gobject-introspection-1.0/gitypeinfo.h')
+               -- g_type_info_hash_pointer_from_argument
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_type_info_hash_pointer_from_argument"
                }"
                end
 
@@ -125,6 +161,30 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_type_tag_to_string"
+               }"
+               end
+
+	gi_type_tag_argument_from_hash_pointer (a_storage_type: INTEGER; a_hash_pointer: POINTER; an_arg: POINTER) 
+
+		-- function gi_type_tag_argument_from_hash_pointer (in `/usr/include/gobject-introspection-1.0/gitypeinfo.h')
+               -- gi_type_tag_argument_from_hash_pointer
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "gi_type_tag_argument_from_hash_pointer"
+               }"
+               end
+
+	gi_type_tag_hash_pointer_from_argument (a_storage_type: INTEGER; an_arg: POINTER): POINTER 
+
+		-- function gi_type_tag_hash_pointer_from_argument (in `/usr/include/gobject-introspection-1.0/gitypeinfo.h')
+               -- gi_type_tag_hash_pointer_from_argument
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "gi_type_tag_hash_pointer_from_argument"
                }"
                end
 

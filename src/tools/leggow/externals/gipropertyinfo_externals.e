@@ -20,6 +20,18 @@ feature {} -- External calls
                }"
                end
 
+	g_property_info_get_getter (an_info: POINTER): POINTER 
+
+		-- function g_property_info_get_getter (in `/usr/include/gobject-introspection-1.0/gipropertyinfo.h')
+               -- g_property_info_get_getter
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_property_info_get_getter"
+               }"
+               end
+
 	g_property_info_get_ownership_transfer (an_info: POINTER): INTEGER 
 
 		-- function g_property_info_get_ownership_transfer (in `/usr/include/gobject-introspection-1.0/gipropertyinfo.h')
@@ -29,6 +41,18 @@ feature {} -- External calls
                        location: "."
                        module_name: "plugin"
                        feature_name: "g_property_info_get_ownership_transfer"
+               }"
+               end
+
+	g_property_info_get_setter (an_info: POINTER): POINTER 
+
+		-- function g_property_info_get_setter (in `/usr/include/gobject-introspection-1.0/gipropertyinfo.h')
+               -- g_property_info_get_setter
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_property_info_get_setter"
                }"
                end
 

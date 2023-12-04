@@ -116,5 +116,53 @@ feature {} -- External calls
                }"
                end
 
+	glib_autoptr_clear_gtype_module (a_ptr: POINTER) 
+
+		-- function glib_autoptr_clear_GTypeModule (in `/usr/include/glib-2.0/gobject/gtypemodule.h')
+               -- glib_autoptr_clear_GTypeModule
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "glib_autoptr_clear_GTypeModule"
+               }"
+               end
+
+	glib_listautoptr_cleanup_gtype_module (a_l: POINTER) 
+
+		-- function glib_listautoptr_cleanup_GTypeModule (in `/usr/include/glib-2.0/gobject/gtypemodule.h')
+               -- glib_listautoptr_cleanup_GTypeModule
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "glib_listautoptr_cleanup_GTypeModule"
+               }"
+               end
+
+	glib_queueautoptr_cleanup_gtype_module (a_q: POINTER) 
+
+		-- function glib_queueautoptr_cleanup_GTypeModule (in `/usr/include/glib-2.0/gobject/gtypemodule.h')
+               -- glib_queueautoptr_cleanup_GTypeModule
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "glib_queueautoptr_cleanup_GTypeModule"
+               }"
+               end
+
+	glib_slistautoptr_cleanup_gtype_module (a_l: POINTER) 
+
+		-- function glib_slistautoptr_cleanup_GTypeModule (in `/usr/include/glib-2.0/gobject/gtypemodule.h')
+               -- glib_slistautoptr_cleanup_GTypeModule
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "glib_slistautoptr_cleanup_GTypeModule"
+               }"
+               end
+
 
 end -- class GTYPEMODULE_EXTERNALS

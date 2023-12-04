@@ -8,6 +8,30 @@ insert ANY undefine is_equal, copy end
 		STANDARD_C_LIBRARY_TYPES
 feature {} -- External calls
 
+	g_binding_dup_source (a_binding: POINTER): POINTER 
+
+		-- function g_binding_dup_source (in `/usr/include/glib-2.0/gobject/gbinding.h')
+               -- g_binding_dup_source
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_binding_dup_source"
+               }"
+               end
+
+	g_binding_dup_target (a_binding: POINTER): POINTER 
+
+		-- function g_binding_dup_target (in `/usr/include/glib-2.0/gobject/gbinding.h')
+               -- g_binding_dup_target
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_binding_dup_target"
+               }"
+               end
+
 	g_binding_flags_get_type: like long_unsigned 
 
 		-- function g_binding_flags_get_type (in `/usr/include/glib-2.0/gobject/gbinding.h')

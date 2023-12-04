@@ -548,6 +548,18 @@ feature {} -- External calls
                }"
                end
 
+	g_type_interface_instantiatable_prerequisite (an_interface_type: like long_unsigned): like long_unsigned 
+
+		-- function g_type_interface_instantiatable_prerequisite (in `/usr/include/glib-2.0/gobject/gtype.h')
+               -- g_type_interface_instantiatable_prerequisite
+               external "plug_in"
+               alias "{
+                       location: "."
+                       module_name: "plugin"
+                       feature_name: "g_type_interface_instantiatable_prerequisite"
+               }"
+               end
+
 	g_type_interface_peek (an_instance_class: POINTER; an_iface_type: like long_unsigned): POINTER 
 
 		-- function g_type_interface_peek (in `/usr/include/glib-2.0/gobject/gtype.h')
