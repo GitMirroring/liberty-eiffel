@@ -327,6 +327,10 @@
 
 #define gparam_spec_class_struct_set_values_cmp(a_structure,a_value) do {(((struct _GParamSpecClass*)(a_structure)))->values_cmp = (a_value);}while(0)
 
+#define gparam_spec_class_struct_get_value_is_valid(a_structure) (((struct _GParamSpecClass*) (a_structure))->value_is_valid)
+
+#define gparam_spec_class_struct_set_value_is_valid(a_structure,a_value) do {(((struct _GParamSpecClass*)(a_structure)))->value_is_valid = (a_value);}while(0)
+
 #define gparam_spec_class_struct_get_dummy(a_structure) (((struct _GParamSpecClass*) (a_structure))->dummy)
 
 #define gparam_spec_class_struct_set_dummy(a_structure,a_value) do {(((struct _GParamSpecClass*)(a_structure)))->dummy = (a_value);}while(0)
@@ -387,6 +391,10 @@
 
 #define gparam_spec_class_struct_set_values_cmp(a_structure,a_value) do {(((struct _GParamSpecClass*)(a_structure)))->values_cmp = (a_value);}while(0)
 
+#define gparam_spec_class_struct_get_value_is_valid(a_structure) (((struct _GParamSpecClass*) (a_structure))->value_is_valid)
+
+#define gparam_spec_class_struct_set_value_is_valid(a_structure,a_value) do {(((struct _GParamSpecClass*)(a_structure)))->value_is_valid = (a_value);}while(0)
+
 #define gparam_spec_class_struct_get_dummy(a_structure) (((struct _GParamSpecClass*) (a_structure))->dummy)
 
 #define gparam_spec_class_struct_set_dummy(a_structure,a_value) do {(((struct _GParamSpecClass*)(a_structure)))->dummy = (a_value);}while(0)
@@ -730,6 +738,18 @@
 
 #define gobject_class_struct_set_flags(a_structure,a_value) do {(((struct _GObjectClass*)(a_structure)))->flags = (a_value);}while(0)
 
+#define gobject_class_struct_get_n_construct_properties(a_structure) (((struct _GObjectClass*) (a_structure))->n_construct_properties)
+
+#define gobject_class_struct_set_n_construct_properties(a_structure,a_value) do {(((struct _GObjectClass*)(a_structure)))->n_construct_properties = (a_value);}while(0)
+
+#define gobject_class_struct_get_pspecs(a_structure) (((struct _GObjectClass*) (a_structure))->pspecs)
+
+#define gobject_class_struct_set_pspecs(a_structure,a_value) do {(((struct _GObjectClass*)(a_structure)))->pspecs = (a_value);}while(0)
+
+#define gobject_class_struct_get_n_pspecs(a_structure) (((struct _GObjectClass*) (a_structure))->n_pspecs)
+
+#define gobject_class_struct_set_n_pspecs(a_structure,a_value) do {(((struct _GObjectClass*)(a_structure)))->n_pspecs = (a_value);}while(0)
+
 #define gobject_class_struct_get_pdummy(a_structure) (((struct _GObjectClass*) (a_structure))->pdummy)
 
 #define gobject_class_struct_set_pdummy(a_structure,a_value) do {(((struct _GObjectClass*)(a_structure)))->pdummy = (a_value);}while(0)
@@ -783,6 +803,18 @@
 #define gobject_class_struct_get_flags(a_structure) (((struct _GObjectClass*) (a_structure))->flags)
 
 #define gobject_class_struct_set_flags(a_structure,a_value) do {(((struct _GObjectClass*)(a_structure)))->flags = (a_value);}while(0)
+
+#define gobject_class_struct_get_n_construct_properties(a_structure) (((struct _GObjectClass*) (a_structure))->n_construct_properties)
+
+#define gobject_class_struct_set_n_construct_properties(a_structure,a_value) do {(((struct _GObjectClass*)(a_structure)))->n_construct_properties = (a_value);}while(0)
+
+#define gobject_class_struct_get_pspecs(a_structure) (((struct _GObjectClass*) (a_structure))->pspecs)
+
+#define gobject_class_struct_set_pspecs(a_structure,a_value) do {(((struct _GObjectClass*)(a_structure)))->pspecs = (a_value);}while(0)
+
+#define gobject_class_struct_get_n_pspecs(a_structure) (((struct _GObjectClass*) (a_structure))->n_pspecs)
+
+#define gobject_class_struct_set_n_pspecs(a_structure,a_value) do {(((struct _GObjectClass*)(a_structure)))->n_pspecs = (a_value);}while(0)
 
 #define gobject_class_struct_get_pdummy(a_structure) (((struct _GObjectClass*) (a_structure))->pdummy)
 
@@ -846,6 +878,18 @@
 #define gobject_class_struct_get_flags(a_structure) (((struct _GObjectClass*) (a_structure))->flags)
 
 #define gobject_class_struct_set_flags(a_structure,a_value) do {(((struct _GObjectClass*)(a_structure)))->flags = (a_value);}while(0)
+
+#define gobject_class_struct_get_n_construct_properties(a_structure) (((struct _GObjectClass*) (a_structure))->n_construct_properties)
+
+#define gobject_class_struct_set_n_construct_properties(a_structure,a_value) do {(((struct _GObjectClass*)(a_structure)))->n_construct_properties = (a_value);}while(0)
+
+#define gobject_class_struct_get_pspecs(a_structure) (((struct _GObjectClass*) (a_structure))->pspecs)
+
+#define gobject_class_struct_set_pspecs(a_structure,a_value) do {(((struct _GObjectClass*)(a_structure)))->pspecs = (a_value);}while(0)
+
+#define gobject_class_struct_get_n_pspecs(a_structure) (((struct _GObjectClass*) (a_structure))->n_pspecs)
+
+#define gobject_class_struct_set_n_pspecs(a_structure,a_value) do {(((struct _GObjectClass*)(a_structure)))->n_pspecs = (a_value);}while(0)
 
 #define gobject_class_struct_get_pdummy(a_structure) (((struct _GObjectClass*) (a_structure))->pdummy)
 
@@ -864,6 +908,7 @@
 #define sizeof_gweak_ref (sizeof(gweak_ref))
 #define sizeof_GWeakRef (sizeof(GWeakRef))
 #define sizeof_gbinding (sizeof(gbinding))
+#define sizeof_gbinding_group (sizeof(gbinding_group))
 #define genum_class_struct_get_minimum(a_structure) (((struct _GEnumClass*) (a_structure))->minimum)
 
 #define genum_class_struct_set_minimum(a_structure,a_value) do {(((struct _GEnumClass*)(a_structure)))->minimum = (a_value);}while(0)
@@ -1430,6 +1475,7 @@
 #define gparam_spec_variant_struct_set_padding(a_structure,a_value) do {(((struct _GParamSpecVariant*)(a_structure)))->padding = (a_value);}while(0)
 
 #define sizeof_gparam_spec_variant (sizeof(gparam_spec_variant))
+#define sizeof_gsignal_group (sizeof(gsignal_group))
 #define gtype_module_struct_get_use_count(a_structure) (((struct _GTypeModule*) (a_structure))->use_count)
 
 #define gtype_module_struct_set_use_count(a_structure,a_value) do {(((struct _GTypeModule*)(a_structure)))->use_count = (a_value);}while(0)
@@ -1574,6 +1620,39 @@
 #define gvalue_array_struct_set_n_prealloced(a_structure,a_value) do {(((struct _GValueArray*)(a_structure)))->n_prealloced = (a_value);}while(0)
 
 #define sizeof_gvalue_array (sizeof(gvalue_array))
+#define gibase_info_struct_get_dummy1(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy1)
+
+#define gibase_info_struct_set_dummy1(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy1 = (a_value);}while(0)
+
+#define gibase_info_struct_get_dummy2(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy2)
+
+#define gibase_info_struct_set_dummy2(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy2 = (a_value);}while(0)
+
+#define gibase_info_struct_get_dummy3(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy3)
+
+#define gibase_info_struct_set_dummy3(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy3 = (a_value);}while(0)
+
+#define gibase_info_struct_get_dummy4(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy4)
+
+#define gibase_info_struct_set_dummy4(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy4 = (a_value);}while(0)
+
+#define gibase_info_struct_get_dummy5(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy5)
+
+#define gibase_info_struct_set_dummy5(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy5 = (a_value);}while(0)
+
+#define gibase_info_struct_get_dummy6(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy6)
+
+#define gibase_info_struct_set_dummy6(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy6 = (a_value);}while(0)
+
+#define gibase_info_struct_get_dummy7(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy7)
+
+#define gibase_info_struct_set_dummy7(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy7 = (a_value);}while(0)
+
+#define gibase_info_struct_get_padding(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->padding)
+
+#define gibase_info_struct_set_padding(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->padding = (a_value);}while(0)
+
+#define sizeof_gibase_info (sizeof(gibase_info))
 #define gibase_info_struct_get_dummy1(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy1)
 
 #define gibase_info_struct_set_dummy1(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy1 = (a_value);}while(0)
@@ -1780,39 +1859,6 @@
 #define sizeof_giargument (sizeof(giargument))
 #define sizeof_gtypelib (sizeof(gtypelib))
 #define sizeof_gtypelib (sizeof(gtypelib))
-#define gibase_info_struct_get_dummy1(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy1)
-
-#define gibase_info_struct_set_dummy1(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy1 = (a_value);}while(0)
-
-#define gibase_info_struct_get_dummy2(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy2)
-
-#define gibase_info_struct_set_dummy2(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy2 = (a_value);}while(0)
-
-#define gibase_info_struct_get_dummy3(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy3)
-
-#define gibase_info_struct_set_dummy3(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy3 = (a_value);}while(0)
-
-#define gibase_info_struct_get_dummy4(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy4)
-
-#define gibase_info_struct_set_dummy4(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy4 = (a_value);}while(0)
-
-#define gibase_info_struct_get_dummy5(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy5)
-
-#define gibase_info_struct_set_dummy5(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy5 = (a_value);}while(0)
-
-#define gibase_info_struct_get_dummy6(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy6)
-
-#define gibase_info_struct_set_dummy6(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy6 = (a_value);}while(0)
-
-#define gibase_info_struct_get_dummy7(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->dummy7)
-
-#define gibase_info_struct_set_dummy7(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->dummy7 = (a_value);}while(0)
-
-#define gibase_info_struct_get_padding(a_structure) (((struct _GIBaseInfoStub*) (a_structure))->padding)
-
-#define gibase_info_struct_set_padding(a_structure,a_value) do {(((struct _GIBaseInfoStub*)(a_structure)))->padding = (a_value);}while(0)
-
-#define sizeof_gibase_info (sizeof(gibase_info))
 #define giattribute_iter_struct_get_data(a_structure) (((struct *) (a_structure))->data)
 
 #define giattribute_iter_struct_set_data(a_structure,a_value) do {(((struct *)(a_structure)))->data = (a_value);}while(0)
@@ -1882,6 +1928,8 @@
 #define sizeof_gtype_plugin (sizeof(gtype_plugin))
 #define sizeof_gparam_spec_pool (sizeof(gparam_spec_pool))
 #define sizeof_gbinding (sizeof(gbinding))
+#define sizeof_gbinding_group (sizeof(gbinding_group))
+#define sizeof_gsignal_group (sizeof(gsignal_group))
 #define sizeof_giunresolved_info (sizeof(giunresolved_info))
 #define sizeof_gtypelib (sizeof(gtypelib))
 #define sizeof_girepository_private (sizeof(girepository_private))

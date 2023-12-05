@@ -34,6 +34,7 @@ feature {ANY} -- Wrapper
       -- Note: currently this is an attribute, updated when eiffel_wrapper is queried 
 
    eiffel_low_level_wrapper: STRING 
+      local i: INTEGER
       do
          Result := "%T"+feature_name+"_low_level"
          if has_arguments then
@@ -112,10 +113,9 @@ feature {ANY} -- Wrapper
                            Result := 
                      ]" # return_type.eiffel_wrapper # symbol)
               else
-                  if return_type.may_return_null then
-                     -- Non native return type, may be NULL.
+                  if may_return_null then -- The non native return type may be NULL.
                      Result.append("[
-                              -- #(1)
+                           %  -- #(1)
                            local a_ptr: POINTER
                            do
                               a_ptr := #(2)
@@ -123,32 +123,30 @@ feature {ANY} -- Wrapper
                                  create Result.from_external_pointer(a_ptr)
                               end
                         ]" # symbol)
-                  else
-                     -- Non native, non-Void return type
+                  else -- A non native, non-Void return type
                      Result.append("[
-                              -- #(1)
+                           %  -- #(1)
                            do
-                              create Result.from_external_pointer(#(2))
-                        ]" # symbol)
+                           %   create Result.from_external_pointer(#(2))
+                        ]" # symbol )
                   end
                end
             else -- it is a command
                Result.append("[
-                     -- #(1)
+                  %   -- #(1)
                   do
-
                   end
                   ]" # symbol)
 
             end
             Result.append("%N%Tend")
          else Result.append("[
-               -- #(1) description (TODO)
+               %  -- #(1) description (TODO)
                external "plug_in"
                alias "{
-                  location: "."
-                  module_name: "plugin"
-                  feature_name: "#(1)"
+               %   location: "."
+               %   module_name: "plugin"
+               %   feature_name: "#(1)"
                }"
                end
             ]" # symbol)
@@ -266,7 +264,7 @@ feature {} -- Implementation
    stored_feaure_name: STRING
 end -- class GI_FUNCTION_INFO
 	
--- Copyright (C) 2013-2022: Paolo Redaelli <paolo.redaelli@gmail.com>
+-- Copyright (C) 2013-2023: Paolo Redaelli <paolo.redaelli@gmail.com>
 -- 
 -- This library is free software; you can redistribute it and/or
 -- modify it under the terms of the GNU Lesser General Public License

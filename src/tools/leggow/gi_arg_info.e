@@ -114,7 +114,13 @@ feature {ANY}
          Result := g_arg_info_get_closure(handle)
       end
 
-feature {} -- Unwrapped
+    type: GI_TYPE_INFO 
+        -- Type information of Current argument
+    do
+        create Result.from_external_pointer(g_arg_info_get_type(handle))
+    ensure Result/=Void
+    end
+ feature {} -- Unwrapped
       --  g_arg_info_get_destroy ()
       --
       -- gint                g_arg_info_get_destroy              (GIArgInfo *info);
@@ -125,13 +131,7 @@ feature {} -- Unwrapped
       --   Returns : index of the GDestroyNotify argument or -1 if there is none
       --
 
-    type: GI_TYPE_INFO 
-        -- Type information of Current argument
-    do
-        create Result.from_external_pointer(g_arg_info_get_type(handle))
-    ensure Result/=Void
-    end
-      --
+     --
       --  g_arg_info_load_type ()
       --
       -- void                g_arg_info_load_type                (GIArgInfo *info,
@@ -148,7 +148,7 @@ feature {} -- Unwrapped
 
 end -- class GI_ARG_INFO
 
--- Copyright (C) 2013-2022: , 2016 Paolo Redaelli <paolo.redaelli@gmail.com>
+-- Copyright (C) 2013-2023: Paolo Redaelli <paolo.redaelli@libero.it>
 -- 
 -- This library is free software; you can redistribute it and/or
 -- modify it under the terms of the GNU Lesser General Public License

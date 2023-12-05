@@ -12,7 +12,7 @@ inherit
 
 insert GITYPEINFO_EXTERNALS
 
-create{GI_INFO_FACTORY, WRAPPER} from_external_pointer
+create {GI_INFO_FACTORY, WRAPPER} from_external_pointer
 
 feature {ANY} -- Wrapper
 	emit_wrapper is
@@ -197,11 +197,9 @@ feature {ANY}
 -- 
 --    info :    a GITypeInfo
 --    Returns : the array type or -1
--- 
 
-feature {} -- Implementation
    is_native_type: BOOLEAN 
-      -- Is the
+      -- Is the type represented by Current type info a native type?
       do
          -- Only simple and statically computable expression are allowed inside "when" of "inspect" statement. Sadly external plug_in are not considered statically computable. So we'll use a sequence of if
          if tag.value = tag.boolean_low_level then Result := True 
@@ -265,7 +263,7 @@ feature {} -- Implementation
 
 end -- class GI_TYPE_INFO
 
--- Copyright (C) 2013-2022: Paolo Redaelli <paolo.redaelli@gmail.com>
+-- Copyright (C) 2013-2023: Paolo Redaelli <paolo.redaelli@gmail.com>
 -- 
 -- This library is free software; you can redistribute it and/or
 -- modify it under the terms of the GNU Lesser General Public License
