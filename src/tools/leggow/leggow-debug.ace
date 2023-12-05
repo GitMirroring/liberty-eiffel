@@ -1,6 +1,6 @@
 -- This file is a template for building an ACE file for your own project.
 -- Copy this file into your working directory (the directory used to
--- run the SmartEiffel compiler) and edit it.
+-- run the LibertyEiffel compiler) and edit it.
 system "leggow.debug"
 root LEGGOW: main
 
@@ -17,15 +17,15 @@ default -- section of the system
    high_memory_compiler (yes);
    profile (no);
 cluster -- section
-   leggow: "loadpath.se" -- ${path_liberty}/src/tools/leggow/loadpath.se"
+   leggow: "${path_liberty}/src/tools/leggow/loadpath.se"
       default
          assertion (all)
       end
-   lib: "../../loadpath.se"
+   lib: "${path_liberty}/src/lib/loadpath.se"
       default
          assertion(boost)
       end
-   common_wrappers: "../../wrappers/common/loadpath.se"
+   common_wrappers: "${path_liberty}/src/lib/wrappers/common/loadpath.se"
         default
             assertion(boost)
         end
