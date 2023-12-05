@@ -9,7 +9,7 @@ inherit GI_CALLABLE_INFO
 
 insert GIFUNCTIONINFO_EXTERNALS
 
-create{GI_REPOSITORY, GI_INFO_FACTORY, WRAPPER} from_external_pointer
+create {GI_REPOSITORY, GI_INFO_FACTORY, WRAPPER} from_external_pointer
 
 feature {ANY} -- Wrapper
 	emit_wrapper is
@@ -115,13 +115,14 @@ feature {ANY} -- Wrapper
               else
                   if may_return_null then -- The non native return type may be NULL.
                      Result.append("[
-                           %  -- #(1)
-                           local a_ptr: POINTER
-                           do
-                              a_ptr := #(2)
-                              if a_ptr.is_not_null then
-                                 create Result.from_external_pointer(a_ptr)
-                              end
+                           %
+                           % -- #(1)
+                           %  local a_ptr: POINTER
+                           %  do
+                           %    a_ptr := #(2)
+                           %   if a_ptr.is_not_null then
+                           %        create Result.from_external_pointer(a_ptr)
+                           %   end
                         ]" # symbol)
                   else -- A non native, non-Void return type
                      Result.append("[

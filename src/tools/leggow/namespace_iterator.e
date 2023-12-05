@@ -1,4 +1,4 @@
-class NAMESPACE_ITERATOR
+clasos NAMESPACE_ITERATOR
 	-- An iterator over the metadata features of a namespace as seen in a
 	-- GI_REPOSITORY the GObject Introspection Repository.
 
@@ -65,9 +65,12 @@ feature {ANY} -- Information
 
 feature {} -- Implementation
 	repo_ptr: POINTER -- Pointer to the GIRepository
+
 feature {ANY} 
 	generation: INTEGER
+
 	iterable_generation: INTEGER 
+
 end -- class NAMESPACE_ITERATOR
 
 -- Copyright (C) 2013-2023: Paolo Redaelli <paolo.redaelli@gmail.com>
