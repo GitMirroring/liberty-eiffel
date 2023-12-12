@@ -1,4 +1,4 @@
-clasos NAMESPACE_ITERATOR
+class NAMESPACE_ITERATOR
 	-- An iterator over the metadata features of a namespace as seen in a
 	-- GI_REPOSITORY the GObject Introspection Repository.
 
